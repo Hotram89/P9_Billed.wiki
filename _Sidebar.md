@@ -1,3 +1,1 @@
-# Installation
-
-# Initialisation
+[Jest](https://github.com/Hotram89/P9_Billed/wiki/Test-Unitaire-Jest)
